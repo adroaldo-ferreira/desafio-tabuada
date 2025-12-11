@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio de Tabuada</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 Desafio de Tabuada</h1>
+        
+        <div class="header">
+            <div class="timer">⏱️ <span id="timer">60</span>s</div>
+            <div class="progress">Questão <span id="atual">1</span>/10</div>
+        </div>
+        
+        <div id="jogo">
+            <div class="questao">
+                <p id="questao">5 × 3 = ?</p>
+                <input type="number" id="resposta" placeholder="Digite sua resposta" autofocus>
+                <button onclick="verificar()">Verificar</button>
+            </div>
+            
+            <div id="feedback" class="resultado"></div>
+        </div>
+        
+        <div id="final" class="final">
+            <h2>Parabéns! 🎉</h2>
+            <p>Você completou o desafio!</p>
+            <div class="score">Acertos: <span id="acertos">0</span><br>Erros: <span id="erros">0</span></div>
+            <button onclick="location.reload()">Jogar Novamente</button>
+        </div>
+    </div>
+</body>
+</html>
